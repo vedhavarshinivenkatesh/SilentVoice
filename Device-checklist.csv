@@ -1,0 +1,13 @@
+Test,Action,Expected,Observed,Pass or fail
+Permission,Deny camera,Manual controls remain usable,,
+Calibration,Hold neutral then turn both ways,Check that both directions are distinguishable,,
+Tracking,Move out of frame,Selection pauses and nothing speaks,,
+False triggers,Read naturally for one minute,No unintended speech,,
+Intent,Select water and wait,Preview stays silent until confirmed,,
+Cancellation,Cancel the preview,No speech and board stays usable,,
+Speech,Confirm once then hold gesture,One utterance only,,
+Tamil,Choose Tamil with a Tamil voice available,Tamil text and audio agree,,
+Fallback,Test without Tamil voice,Show readable Tamil and explain missing audio,,
+Stop,Turn camera off,Video tracks end and manual controls work,,
+Typing,Use keyboard only,Select confirm and cancel without camera,,
+Privacy,Inspect network traffic during use,No camera frames leave the device,,
